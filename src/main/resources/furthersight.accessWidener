@@ -1,0 +1,3 @@
+accessWidener   v2  named
+accessible field net/minecraft/client/world/ClientChunkManager emptyChunk Lnet/minecraft/world/chunk/WorldChunk;
+accessible field net/minecraft/client/world/ClientChunkManager lightingProvider Lnet/minecraft/world/chunk/light/LightingProvider;

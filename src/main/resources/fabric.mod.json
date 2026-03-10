@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "furthersight",
+  "version": "${version}",
+  "name": "FurtherSight",
+  "description": "Farsight lets you see further than the servers view distance",
+  "authors": [
+    "Someaddon"
+  ],
+  "contact": {
+    "homepage": "",
+    "sources": ""
+  },
+  "license": "ARR",
+  "icon": "assets/modid/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "fr.arcane.furthersight.Furthersight"
+    ],
+    "client": [
+      "fr.arcane.furthersight.client.FurthersightClient"
+    ]
+  },
+  "mixins": [
+    "furthersight.mixins.json"
+  ],
+  "accessWidener": "furthersight.accessWidener",
+  "depends": {
+    "fabricloader": ">=0.11.3",
+    "fabric": "*",
+    "minecraft": "1.21.x",
+    "cupboard": "*",
+    "java": ">=21"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}
